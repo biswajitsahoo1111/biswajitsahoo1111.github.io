@@ -4,6 +4,16 @@
   
   
   <url>
+    <loc>http://localhost:1313/blog/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/tags/robotics/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/tags/simulation/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/blog/simulator-vs-emulator/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/tags/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
     <loc>http://localhost:1313/tags/ai/</loc><lastmod>2026-08-07T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/events/2026_08_07_srm/</loc><lastmod>2026-08-07T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
@@ -11,8 +21,6 @@
     <loc>http://localhost:1313/tags/deployment/</loc><lastmod>2026-08-07T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/tags/fault-diagnosis/</loc><lastmod>2026-08-07T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>http://localhost:1313/tags/</loc><lastmod>2026-08-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/events/</loc><lastmod>2026-08-07T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
@@ -51,8 +59,6 @@
     <loc>http://localhost:1313/events/2024_12_18_kiit/</loc><lastmod>2024-12-18T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/projects/</loc><lastmod>2024-05-19T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>http://localhost:1313/blog/</loc><lastmod>2026-08-22T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/blog/compute-element-stiffness-matrix-symbolically/</loc><lastmod>2024-02-23T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>

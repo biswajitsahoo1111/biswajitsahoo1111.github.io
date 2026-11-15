@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Simulation | Biswajit Sahoo</title>
+    <link>http://localhost:1313/tags/simulation/</link>
+      <atom:link href="http://localhost:1313/tags/simulation/index.xml" rel="self" type="application/rss+xml" />
+    <description>Simulation</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 15 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu_8653216acba6f460.png</url>
+      <title>Simulation</title>
+      <link>http://localhost:1313/tags/simulation/</link>
+    </image>
+    
+    <item>
+      <title>Simulator vs Emulator</title>
+      <link>http://localhost:1313/blog/simulator-vs-emulator/</link>
+      <pubDate>Sun, 15 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/simulator-vs-emulator/</guid>
+      <description>&lt;p&gt;Simulators and emulators are often confused with each other. This post explains what each one is, with examples.&lt;/p&gt;
+&lt;h2 id=&#34;what-is-a-simulator&#34;&gt;What is a simulator?&lt;/h2&gt;
+&lt;p&gt;A simulator is an effort to replicate the real behavior of a system that we are interested in understanding. A simulator can be a software simulator or a hardware one.&lt;/p&gt;
+&lt;h3 id=&#34;software-simulators&#34;&gt;Software simulators&lt;/h3&gt;
+&lt;p&gt;We don&amp;rsquo;t completely understand the climate. Had we understood it completely, we would have been able to accurately predict it for any future time, and there wouldn&amp;rsquo;t have been any need for forecasts. However, since we don&amp;rsquo;t understand the climate fully, our next best shot at it is to create a simulation of it and use that simulation for forecast. Climatologists build software simulations of climate models.&lt;/p&gt;
+&lt;p&gt;In robotics, the behavior of robots in an environment and robot dynamics in that environment are usually simulated in software. 
+ and 
+ are popular robotics simulation platforms.&lt;/p&gt;
+&lt;h3 id=&#34;hardware-simulators&#34;&gt;Hardware simulators&lt;/h3&gt;
+&lt;p&gt;Hardware simulators do exist for certain applications. Flight simulators, which simulate cockpit controls, displays, and aircraft motion, are examples of hardware simulators.&lt;/p&gt;
+&lt;h2 id=&#34;what-is-an-emulator&#34;&gt;What is an emulator?&lt;/h2&gt;
+&lt;p&gt;An emulator closely reproduces the behavior of the system it imitates, so it can be used in place of the real thing for testing. Emulators exist for both software and hardware.&lt;/p&gt;
+&lt;h3 id=&#34;software-emulators&#34;&gt;Software emulators&lt;/h3&gt;
+&lt;p&gt;The recently released Amazon Web Services (AWS) emulator is an example of a software emulator. Developers can run it on their own system or infrastructure for services such as:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;S3 (Simple Storage Service)&lt;/li&gt;
+&lt;li&gt;SQS (Simple Queue Service)&lt;/li&gt;
+&lt;li&gt;DynamoDB&lt;/li&gt;
+&lt;li&gt;Lambda, and more&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This lets them test their applications without actually using the corresponding AWS cloud services. If everything works fine with the emulator, they can be confident that it will also work as intended with the cloud-provided AWS APIs.&lt;/p&gt;
+&lt;h3 id=&#34;hardware-emulators&#34;&gt;Hardware emulators&lt;/h3&gt;
+&lt;p&gt;One of the applications where hardware emulators are used is chip development. Chip development is a complex process that takes significant amount of time and costs millions.&lt;/p&gt;
+&lt;p&gt;A chip contains millions (sometimes billions) of electronic parts such as logic gates, registers, and wires. The standard process when designing a new chip is to write RTL (register-transfer level) code in a hardware description language (HDL) such as Verilog. Verilog provides higher-level abstractions that allow chip designers to test functionality without needing actual gates or wires. The chip&amp;rsquo;s design (RTL) is then loaded into a hardware emulator such as the 
+, which has thousands of parallel processors.&lt;/p&gt;
+&lt;p&gt;For a chip to work properly, its CPU, memory, caches, and I/O blocks must work together seamlessly. Testing these by running the design in a software simulation is extremely slow. Emulators take orders of magnitude less time than software simulation to perform the tests that help verify the chip design.&lt;/p&gt;
+&lt;p&gt;If bugs are found after fabrication, fixing them is very expensive. Therefore, designers test the chip design in emulators before fabrication, and the chips are fabricated only after successful verification. Emulators help ensure that the chip&amp;rsquo;s logic works as intended before fabrication.&lt;/p&gt;
+&lt;h2 id=&#34;references&#34;&gt;References&lt;/h2&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>
