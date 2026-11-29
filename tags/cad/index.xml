@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>CAD | Biswajit Sahoo</title>
+    <link>http://localhost:1313/tags/cad/</link>
+      <atom:link href="http://localhost:1313/tags/cad/index.xml" rel="self" type="application/rss+xml" />
+    <description>CAD</description>
+    <generator>HugoBlox Kit (https://hugoblox.com)</generator><language>en-us</language><lastBuildDate>Sun, 29 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <image>
+      <url>http://localhost:1313/media/icon_hu_8653216acba6f460.png</url>
+      <title>CAD</title>
+      <link>http://localhost:1313/tags/cad/</link>
+    </image>
+    
+    <item>
+      <title>How 3D Shapes are represented in CAD</title>
+      <link>http://localhost:1313/blog/how-3d-shapes-are-represented-in-cad/</link>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>http://localhost:1313/blog/how-3d-shapes-are-represented-in-cad/</guid>
+      <description>&lt;p&gt;This post introduces the CAD–CAE–CAM workflow and explores how CAD represents 3D shapes.&lt;/p&gt;
+&lt;h2 id=&#34;the-cadcaecam-workflow&#34;&gt;The CAD–CAE–CAM Workflow&lt;/h2&gt;
+&lt;p&gt;Computers are increasingly being used in all disciplines, and manufacturing is no exception. Before a part is manufactured, it has to go through three major steps. First, the part has to be designed. Second, the design is tested under operational loads in simulation, and its behavior is observed. This step may also involve design modifications to ensure that the part&amp;rsquo;s behavior is satisfactory under the intended load. Third, the part&amp;rsquo;s design needs to be converted into machine code (for example, G-code, where G stands for geometric) that is used to manufacture the part.&lt;/p&gt;
+&lt;p&gt;The first step is called Computer-Aided Design (CAD). It is concerned only with designing the part, using a computer to do so. The second step, i.e., verifying the design under operational loads, is done using Computer-Aided Engineering (CAE). This is done to ensure that the actual stress distribution does not exceed the permissible stress in any section of the design and that deformations remain within acceptable limits. If any deviation is found during this step, the design is modified to make it conform to acceptable engineering limits. The third step, converting the design to machine code, is done using Computer-Aided Manufacturing (CAM). CAM converts the design into toolpaths and G-code that a computer-controlled machine can follow to manufacture the part. 
+ is proprietary software used for CAD. Open-source software also exists in the CAD domain. A popular option is 
+. One proprietary software package commonly used in CAE is 
+. A proprietary software package for CAM that also includes CAD capabilities is 
+.&lt;/p&gt;
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+
+
+&lt;div class=&#34;callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500&#34; 
+     data-callout=&#34;note&#34; 
+     data-callout-metadata=&#34;&#34;&gt;
+  &lt;span class=&#34;callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300&#34;&gt;
+    &lt;svg height=&#34;24&#34; xmlns=&#34;http://www.w3.org/2000/svg&#34; viewBox=&#34;0 0 24 24&#34;&gt;&lt;path fill=&#34;none&#34; stroke=&#34;currentColor&#34; stroke-linecap=&#34;round&#34; stroke-linejoin=&#34;round&#34; stroke-width=&#34;1.5&#34; d=&#34;m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125&#34;/&gt;&lt;/svg&gt;
+  &lt;/span&gt;
+  &lt;div class=&#34;callout-content dark:text-neutral-300&#34;&gt;
+    &lt;div class=&#34;callout-title font-semibold mb-1&#34;&gt;Note&lt;/div&gt;
+    &lt;div class=&#34;callout-body&#34;&gt;&lt;p&gt;In this post, we are not considering the use of computers during manufacturing itself. Manufacturing is a complex process involving assembly lines that require coordination and continuous inspection. These days, all of that is being done using computers, with increasing adoption of artificial intelligence.&lt;/p&gt;&lt;/div&gt;
+  &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;p&gt;Before mass production of a part, there may be another optional step: prototyping, in which a few components are manufactured to study the part&amp;rsquo;s effectiveness.&lt;/p&gt;
+&lt;p&gt;Solid modeling is the process of creating 3D objects. These solids can be described using different representation schemes.&lt;/p&gt;
+&lt;h2 id=&#34;solid-representation-schemes&#34;&gt;Solid representation schemes&lt;/h2&gt;
+&lt;p&gt;Three popular approaches used in CAD to model 3D objects are mentioned below.&lt;/p&gt;
+&lt;h3 id=&#34;boundary-representation-b-rep&#34;&gt;Boundary Representation (B-Rep)&lt;/h3&gt;
+&lt;p&gt;It describes a solid by its boundaries (faces, edges, and vertices). In B-rep, a shape is represented by geometry (mathematical descriptions of those faces, edges, NURBS—&lt;strong&gt;N&lt;/strong&gt;on-&lt;strong&gt;U&lt;/strong&gt;niform &lt;strong&gt;R&lt;/strong&gt;ational &lt;strong&gt;B&lt;/strong&gt;-&lt;strong&gt;S&lt;/strong&gt;plines, etc.) and the topological relationships between faces, edges, and vertices.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&#34;b-rep.png&#34;
+       alt=&#34;Boundary Representation&#34;
+        style=&#34;width: 400px; height: 300px; max-width: 100%; object-fit: contain; display: block; margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;text-align: center;&#34;&gt;
+    Boundary representation of an object (Source: &lt;a href=&#34;https://www.shapr3d.com/content-library/what-is-b-rep&#34;&gt;shapr3D article&lt;/a&gt;)
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Popular free software packages that use B-rep in 3D modeling include 
+ (built on top of 
+) and 
+ (built on top of 
+), among others.&lt;/p&gt;
+&lt;h3 id=&#34;constructive-solid-geometry-csg&#34;&gt;Constructive Solid Geometry (CSG)&lt;/h3&gt;
+&lt;p&gt;It describes a solid as a combination of primitives (such as spheres, cylinders, cubes, etc.) and Boolean operations (such as union, intersection, difference, etc.). The following image from 
+ explains the approach.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&#34;CSG_tree_wikipedia.png&#34;
+       alt=&#34;Constructive Solid Geometry&#34;
+       style=&#34;width: 400px; height: 300px; max-width: 100%; object-fit: contain; display: block; margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;text-align: center;&#34;&gt;
+    Inspect from bottom to top to see how primitive objects are combined to create the solid object at the top. (Source: &lt;a href=&#34;https://en.wikipedia.org/wiki/Constructive_solid_geometry&#34;&gt;Wikipedia&lt;/a&gt;)
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;A popular free software package that uses CSG-based 3D modeling is 
+.&lt;/p&gt;
+&lt;h3 id=&#34;implicit-modeling&#34;&gt;Implicit modeling&lt;/h3&gt;
+&lt;p&gt;It describes an object using mathematical functions over a field. This approach is mainly used to design complex periodic and non-periodic lattice structures. The following image shows the difference between B-rep and implicit modeling.&lt;/p&gt;
+&lt;figure&gt;
+  &lt;img src=&#34;implicit_modeling.png&#34;
+       alt=&#34;Implicit modeling&#34;
+       style=&#34;width: 400px; height: 300px; max-width: 100%; object-fit: contain; display: block; margin: 0 auto;&#34;&gt;
+  &lt;figcaption style=&#34;text-align: center;&#34;&gt;
+    Difference between B-rep and implicit modeling. (Source: &lt;a href=&#34;https://docs.ntop.com/Product-Documentation/ntop/_concept/modeling&#34;&gt;nTop article&lt;/a&gt;)
+  &lt;/figcaption&gt;
+&lt;/figure&gt;
+&lt;p&gt;Proprietary software packages using implicit modeling include 
+ and 
+.&lt;/p&gt;
+&lt;h3 id=&#34;others-meshes-voxels-point-clouds&#34;&gt;Others: Meshes, Voxels, Point Clouds&lt;/h3&gt;
+&lt;p&gt;Along with the three approaches described above, other 3D representation schemes are also available.&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;
+&lt;p&gt;Meshes&lt;/p&gt;
+&lt;p&gt;Meshes represent shapes using polygons, often triangles. Although a 3D object can be represented by a closed, watertight mesh, B-rep is usually preferred over meshes when precise dimensions are required for manufacturing.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Voxels&lt;/p&gt;
+&lt;p&gt;Voxels represent an object as being made of a grid of 3D cells.&lt;/p&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;p&gt;Point Clouds&lt;/p&gt;
+&lt;p&gt;Point clouds represent an object as a set of points in 3D space. By themselves, these points do not define a solid boundary.&lt;/p&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;In an upcoming post, we will venture into the details of how boundary representation (B-rep) enables the creation of parametric designs.&lt;/p&gt;
+&lt;h3 id=&#34;references&#34;&gt;References&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;
+, Shapr3D.&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+, Wikipedia.&lt;/li&gt;
+&lt;li&gt;
+&lt;/li&gt;
+&lt;li&gt;
+, nTop Blog&lt;/li&gt;
+&lt;/ul&gt;
+</description>
+    </item>
+    
+  </channel>
+</rss>

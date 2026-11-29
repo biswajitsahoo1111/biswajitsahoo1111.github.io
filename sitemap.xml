@@ -4,15 +4,21 @@
   
   
   <url>
-    <loc>http://localhost:1313/blog/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+    <loc>http://localhost:1313/blog/</loc><lastmod>2026-11-29T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/tags/cad/</loc><lastmod>2026-11-29T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/blog/how-3d-shapes-are-represented-in-cad/</loc><lastmod>2026-11-29T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/tags/manufacturing/</loc><lastmod>2026-11-29T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
+  <url>
+    <loc>http://localhost:1313/tags/</loc><lastmod>2026-11-29T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/tags/robotics/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/tags/simulation/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/blog/simulator-vs-emulator/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
-  <url>
-    <loc>http://localhost:1313/tags/</loc><lastmod>2026-11-15T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
     <loc>http://localhost:1313/tags/ai/</loc><lastmod>2026-08-07T00:00:00+00:00</lastmod><changefreq>weekly</changefreq></url>
   <url>
