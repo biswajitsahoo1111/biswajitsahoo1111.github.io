@@ -1,6 +1,6 @@
 <!doctype html>
 <!-- This site was created with Hugo Blox. https://hugoblox.com -->
-<!-- Last Published: November 30, 2026 --><html lang="en-us" dir="ltr"
+<!-- Last Published: December 1, 2026 --><html lang="en-us" dir="ltr"
       data-wc-theme-default="system"
       data-hbb-relurl="/">
   
@@ -9397,6 +9397,54 @@
     overflow-x: auto;
 }
 </style>
+
+
+
+  
+  
+  
+  
+  
+
+
+
+
+
+  
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  
+  
+
+
+<div class="callout flex px-4 py-3 mb-6 rounded-md border-l-4 bg-blue-100 dark:bg-blue-900 border-blue-500" 
+     data-callout="note" 
+     data-callout-metadata="">
+  <span class="callout-icon pr-3 pt-1 text-blue-600 dark:text-blue-300">
+    <svg height="24" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m16.862 4.487l1.687-1.688a1.875 1.875 0 1 1 2.652 2.652L6.832 19.82a4.5 4.5 0 0 1-1.897 1.13l-2.685.8l.8-2.685a4.5 4.5 0 0 1 1.13-1.897zm0 0L19.5 7.125"/></svg>
+  </span>
+  <div class="callout-content dark:text-neutral-300">
+    <div class="callout-title font-semibold mb-1">Note</div>
+    <div class="callout-body"><p>This blog contains several equations. If equations are not rendered properly in this page, readers are requested to download the jupyter notebook (from the above GitHub link) and use it. All the content of this blog is also available in the jupyter notebook.</p></div>
+  </div>
+</div>
+
 <p>In this notebook, we will try to compute the stiffness matrix of a rectangular element using symbolic computations in Julia. Traditionally in undergraduate curriculum, computations of stiffness matrix for different elements are taught using hand calculations. However, using symbolic calculations along with matrix notation it is straight forward to derive those matrices. Though MATLAB is still widely used in engineering courses and also contains symbolic computation module, we will use Julia as it is open source and Julia&rsquo;s matrix notations are nearly identical to that of MATLAB&rsquo;s. Steps to run this notebook in VS Code along with different required installations can be found <a href="https://code.visualstudio.com/docs/languages/julia" target="_blank" rel="noopener">here</a>.</p>
 <p>Below, we will go over the steps followed to derive the element stiffness matrix. We will briefly go over the theory and use only the required equations. For a detailed exploration, readers are directed to the books mentioned in the references. Our example is focused on rectangular element only. However, the same approach can be followed for other elements with minor modifications.</p>
 <p>Steps to derive element stiffness matrix:</p>
@@ -9407,7 +9455,6 @@
 <li>Derive the element stiffness matrix</li>
 </ol>
 <p>All the steps are briefly elaborated below along with the code to implement it. The notebook can be run from beginning to end sequentially to get the required results.</p>
-<p><strong>Note</strong>: This blog contains several equations. If equations are not rendered properly in this page, readers are requested to download the jupyter notebook (from above) and use it. All the content of this blog is also available in the jupyter notebook.</p>
 <h2 id="1-select-the-element-type">1. Select the element type</h2>
 <h3 id="bilinear-rectangle-q4-element">Bilinear Rectangle (Q4) Element</h3>
 <p>
