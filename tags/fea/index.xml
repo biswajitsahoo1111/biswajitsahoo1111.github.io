@@ -280,7 +280,7 @@ $$ \begin{equation}
 \right]
 \end{equation}
 &lt;/div&gt;
-&lt;h3 id=&#34;3-define-strain-displacement-and-stress-strain-relationship&#34;&gt;3. Define strain-displacement and stress-strain relationship&lt;/h3&gt;
+&lt;h2 id=&#34;3-define-strain-displacement-and-stress-strain-relationship&#34;&gt;3. Define strain-displacement and stress-strain relationship&lt;/h2&gt;
 &lt;p&gt;Using the definition of axial and shear strain, the strain-displacement equation (in matrix form) can be written as follows:
 
 $$\begin{bmatrix}
